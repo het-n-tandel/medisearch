@@ -93,3 +93,8 @@ Compile the application to verify build integrity:
 ```bash
 npm run build
 ```
+---
+
+### Live Demo 
+
+[http://medisearch0.vercel.app](http://medisearch0.vercel.app)
