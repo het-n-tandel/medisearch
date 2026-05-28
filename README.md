@@ -71,8 +71,8 @@ OPENAI_API_KEY=your-openai-api-key-here
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/het-n-tandel/voice-ai.git
-cd voice-ai
+git clone https://github.com/het-n-tandel/medisearch.git
+cd medisearch
 npm install
 ```
 
